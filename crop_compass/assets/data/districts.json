@@ -1,0 +1,965 @@
+[
+  {
+    "name": "Chennai",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay loam", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "A staple crop well-suited for areas with moderate rainfall, like the outskirts of Chennai."},
+          {"name": "Groundnut", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹12,000 per acre", "description": "A legume crop rich in oil and protein, grows well in Chennai's climate with proper irrigation."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chilli", "soilType": "Sandy loam", "growTime": "100 days", "costEstimation": "₹18,000 per acre", "description": "A high-value spice crop that thrives in Chennai's post-monsoon season."},
+          {"name": "Tomato", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹15,000 per acre", "description": "A cash crop widely cultivated in Chennai's rural areas, well-suited for the dry season."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "80 days", "costEstimation": "₹9,500 per acre", "description": "A heat-tolerant fruit crop popular for its high yield and demand in the summer."},
+          {"name": "Cucumber", "soilType": "Loamy", "growTime": "60 days", "costEstimation": "₹7,000 per acre", "description": "A quick-growing vegetable crop suited for Chennai's warm climate."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Coimbatore",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Maize", "soilType": "Loamy, Red", "growTime": "90 days", "costEstimation": "₹18,000 per acre", "description": "A versatile cereal grain."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Sunflower", "soilType": "Loamy, Red", "growTime": "90 days", "costEstimation": "₹15,000 per acre", "description": "An oilseed crop with high yield potential."},
+          {"name": "Sorghum", "soilType": "Loamy, Red", "growTime": "85 days", "costEstimation": "₹11,000 per acre", "description": "A drought-resistant cereal crop."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Muskmelon", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹9,000 per acre", "description": "A summer fruit crop."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Erode",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Sugarcane", "soilType": "Red, Alluvial", "growTime": "12 months", "costEstimation": "₹25,000 per acre", "description": "A major cash crop for sugar production."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Garlic", "soilType": "Red, Alluvial", "growTime": "150 days", "costEstimation": "₹22,000 per acre", "description": "A spice crop used in various cuisines."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Bottle Gourd", "soilType": "Sandy loam", "growTime": "55 days", "costEstimation": "₹7,000 per acre", "description": "A summer vegetable crop."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tirupur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Cotton", "soilType": "Alluvial", "growTime": "150 days", "costEstimation": "₹20,000 per acre", "description": "A fiber crop used in textiles."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Alluvial", "growTime": "65 days", "costEstimation": "₹10,000 per acre", "description": "A protein-rich legume used in various dishes."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹8,000 per acre", "description": "A summer vegetable with high nutritional value."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Madurai",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Chilli", "soilType": "Red, Sandy", "growTime": "120 days", "costEstimation": "₹20,000 per acre", "description": "A popular spice crop."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Tomato", "soilType": "Red, Sandy", "growTime": "90 days", "costEstimation": "₹18,000 per acre", "description": "A vegetable widely used in cooking."},
+          {"name": "Mustard", "soilType": "Red, Sandy", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "An oilseed crop used in culinary applications."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Bitter Gourd", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹9,000 per acre", "description": "A summer vegetable known for its medicinal properties."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tirunelveli",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Cotton", "soilType": "Alluvial, Red", "growTime": "150 days", "costEstimation": "₹20,000 per acre", "description": "A fiber crop used in textiles."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Alluvial, Red", "growTime": "65 days", "costEstimation": "₹10,000 per acre", "description": "A protein-rich legume used in various dishes."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹8,000 per acre", "description": "A summer vegetable with high nutritional value."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Thanjavur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Rice", "soilType": "Alluvial", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A staple food crop, rich in carbohydrates."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Mustard", "soilType": "Alluvial", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "An oilseed crop used in culinary applications."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "70 days", "costEstimation": "₹8,000 per acre", "description": "A summer fruit crop high in water content."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Salem",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Sorghum", "soilType": "Red, Sandy", "growTime": "90 days", "costEstimation": "₹12,000 per acre", "description": "A drought-resistant cereal crop."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Barley", "soilType": "Red, Sandy", "growTime": "120 days", "costEstimation": "₹14,000 per acre", "description": "A cereal grain used for food and fodder."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Okra", "soilType": "Sandy loam", "growTime": "50 days", "costEstimation": "₹7,000 per acre", "description": "A summer vegetable rich in vitamins."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Virudhunagar",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Pulses", "soilType": "Red, Sandy", "growTime": "80 days", "costEstimation": "₹9,000 per acre", "description": "Leguminous crops that enrich the soil."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Wheat", "soilType": "Red, Sandy", "growTime": "120 days", "costEstimation": "₹14,000 per acre", "description": "A staple cereal crop."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Bottle Gourd", "soilType": "Sandy loam", "growTime": "55 days", "costEstimation": "₹7,000 per acre", "description": "A summer vegetable with high nutritional value."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kanyakumari",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Rubber", "soilType": "Clay, Sandy", "growTime": "5 years", "costEstimation": "₹50,000 per acre", "description": "A cash crop for rubber production."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Cardamom", "soilType": "Sandy loam", "growTime": "2 years", "costEstimation": "₹70,000 per acre", "description": "A spice crop valued in international markets."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Chilli", "soilType": "Sandy loam", "growTime": "120 days", "costEstimation": "₹20,000 per acre", "description": "A spice crop used extensively in cooking."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ramnad",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Millet", "soilType": "Sandy", "growTime": "100 days", "costEstimation": "₹6,000 per acre", "description": "A drought-resistant cereal crop well-suited for arid regions."},
+          {"name": "Black Gram", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹7,500 per acre", "description": "A pulse crop that enriches soil nitrogen levels."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Coriander", "soilType": "Sandy loam", "growTime": "70 days", "costEstimation": "₹5,000 per acre", "description": "A herb grown for its aromatic leaves and seeds."},
+          {"name": "Mustard", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop well-suited for dry climates."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Sunflower", "soilType": "Sandy loam", "growTime": "80 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop tolerant to high temperatures."},
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹6,500 per acre", "description": "A versatile vegetable crop high in fiber and nutrients."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tenkasi",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay loam", "growTime": "120 days", "costEstimation": "₹14,000 per acre", "description": "A staple crop in Tamil Nadu, well-suited to areas with moderate rainfall."},
+          {"name": "Maize", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹10,000 per acre", "description": "A versatile cereal crop grown for food, fodder, and industry."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chilli", "soilType": "Sandy loam", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A spice crop popular for its high yield and resilience in Tenkasi's climate."},
+          {"name": "Sesame", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹7,000 per acre", "description": "An oilseed crop well-suited for the dry climate and light soils of Tenkasi."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Cucumber", "soilType": "Loamy", "growTime": "60 days", "costEstimation": "₹6,000 per acre", "description": "A quick-growing vegetable crop, ideal for the summer season."},
+          {"name": "Bitter Gourd", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹8,000 per acre", "description": "A summer vegetable crop known for its health benefits."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Thoothukudi",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Pearl Millet", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹5,500 per acre", "description": "A drought-resistant cereal crop ideal for arid regions and low rainfall."},
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "75 days", "costEstimation": "₹6,500 per acre", "description": "A pulse crop that enriches soil fertility and is resilient to dry conditions."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Sorghum", "soilType": "Sandy loam", "growTime": "100 days", "costEstimation": "₹7,500 per acre", "description": "A versatile and drought-tolerant crop suitable for fodder and grain."},
+          {"name": "Cotton", "soilType": "Loamy", "growTime": "180 days", "costEstimation": "₹12,000 per acre", "description": "A cash crop that performs well in semi-arid conditions."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Sesame", "soilType": "Sandy", "growTime": "85 days", "costEstimation": "₹7,000 per acre", "description": "An oilseed crop suitable for high temperatures and minimal water."},
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "70 days", "costEstimation": "₹8,500 per acre", "description": "A high-demand summer fruit crop that thrives in warm climates."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mayiladuthurai",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay loam", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A staple crop requiring abundant water, ideal for areas with consistent monsoon rains."},
+          {"name": "Black Gram", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹6,000 per acre", "description": "A pulse crop that enriches soil with nitrogen and is suitable for moderate rainfall."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Mustard", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop suited for the cooler months and lower water requirements."},
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "110 days", "costEstimation": "₹10,000 per acre", "description": "A drought-resistant crop ideal for winter cultivation."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "80 days", "costEstimation": "₹7,500 per acre", "description": "A vegetable crop that grows well in warmer climates."},
+          {"name": "Muskmelon", "soilType": "Sandy", "growTime": "70 days", "costEstimation": "₹8,000 per acre", "description": "A fruit crop suited for summer heat, requiring minimal water once established."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pudukottai",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Pearl Millet", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹5,000 per acre", "description": "A hardy cereal crop, resistant to drought, ideal for regions with low rainfall."},
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "75 days", "costEstimation": "₹6,500 per acre", "description": "A nitrogen-fixing pulse crop that enriches soil fertility."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Sorghum", "soilType": "Sandy loam", "growTime": "100 days", "costEstimation": "₹7,000 per acre", "description": "A drought-tolerant crop used for both fodder and grain."},
+          {"name": "Cotton", "soilType": "Loamy", "growTime": "180 days", "costEstimation": "₹12,000 per acre", "description": "A valuable cash crop that thrives in semi-arid conditions."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Sesame", "soilType": "Sandy", "growTime": "85 days", "costEstimation": "₹7,000 per acre", "description": "An oilseed crop that tolerates high temperatures, perfect for summer."},
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "70 days", "costEstimation": "₹8,500 per acre", "description": "A popular summer fruit crop with high yield."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Perambalur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Maize", "soilType": "Loamy", "growTime": "110 days", "costEstimation": "₹9,000 per acre", "description": "A versatile cereal crop with high adaptability to Perambalur's soil and climate."},
+          {"name": "Cotton", "soilType": "Sandy loam", "growTime": "180 days", "costEstimation": "₹12,000 per acre", "description": "A cash crop suitable for the Kharif season in Perambalur."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chickpea", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹7,000 per acre", "description": "A drought-resistant legume crop ideal for winter cultivation."},
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹10,000 per acre", "description": "An oilseed crop yielding high-quality oil."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A summer fruit crop providing good return for farmers."},
+          {"name": "Pumpkin", "soilType": "Loamy", "growTime": "80 days", "costEstimation": "₹7,000 per acre", "description": "A warm-season vegetable that requires minimal care."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Nagapattinam",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "A water-intensive staple crop, ideal for Nagapattinam's coastal climate."},
+          {"name": "Sugarcane", "soilType": "Clay loam", "growTime": "360 days", "costEstimation": "₹25,000 per acre", "description": "A cash crop that grows well with high water availability."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Black Gram", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹6,500 per acre", "description": "A legume crop that enriches soil fertility."},
+          {"name": "Sesame", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹7,500 per acre", "description": "An oilseed crop for Nagapattinam's cooler winter months."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,000 per acre", "description": "A quick-growing pulse crop ideal for summer."},
+          {"name": "Cucumber", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹7,000 per acre", "description": "A fast-growing summer vegetable popular in warm climates."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ariyalur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Cotton", "soilType": "Sandy loam", "growTime": "180 days", "costEstimation": "₹12,000 per acre", "description": "A hardy cash crop well-suited for Ariyalur's semi-arid conditions."},
+          {"name": "Maize", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹9,500 per acre", "description": "A versatile cereal crop adapting well to Ariyalur's soil."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chickpea", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹7,200 per acre", "description": "A drought-resistant legume that adds nitrogen to the soil."},
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "95 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop with high adaptability to dry winters."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,000 per acre", "description": "A summer fruit crop generating high profits in the local market."},
+          {"name": "Muskmelon", "soilType": "Sandy", "growTime": "70 days", "costEstimation": "₹8,200 per acre", "description": "A warm-weather fruit ideal for hot and dry summer conditions."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Trichy",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay loam", "growTime": "120 days", "costEstimation": "₹15,500 per acre", "description": "A staple crop suitable for Trichirappalli's rainy season."},
+          {"name": "Sugarcane", "soilType": "Clay loam", "growTime": "360 days", "costEstimation": "₹24,000 per acre", "description": "A high-water-requirement cash crop providing steady income."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Black Gram", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹6,800 per acre", "description": "A legume improving soil fertility with moderate water needs."},
+          {"name": "Mustard", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop performing well in dry winter months."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,200 per acre", "description": "A short-duration pulse crop suitable for the summer season."},
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "80 days", "costEstimation": "₹7,300 per acre", "description": "A summer vegetable performing well in hot weather."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Theni",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay loam", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A water-intensive staple crop suitable for the monsoon season."},
+          {"name": "Banana", "soilType": "Loamy", "growTime": "300 days", "costEstimation": "₹30,000 per acre", "description": "A perennial crop ideal for Theni's warm climate with high demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Tomato", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹7,500 per acre", "description": "A widely grown vegetable crop for cooler winter months."},
+          {"name": "Carrot", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹8,000 per acre", "description": "A winter vegetable yielding high returns in Theni's climate."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A summer fruit crop ideal for warm temperatures."},
+          {"name": "Chilli", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹9,000 per acre", "description": "A summer spice crop providing good profit margins."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sivagangai",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Pearl Millet", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹5,000 per acre", "description": "A drought-resistant cereal ideal for areas with low rainfall."},
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "75 days", "costEstimation": "₹6,500 per acre", "description": "A legume crop enriching soil fertility under moderate rainfall."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Groundnut", "soilType": "Sandy loam", "growTime": "120 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop performing well in dry winter conditions."},
+          {"name": "Sorghum", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹7,000 per acre", "description": "A drought-tolerant grain crop well-suited to Sivagangai's climate."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Sesame", "soilType": "Sandy", "growTime": "85 days", "costEstimation": "₹7,500 per acre", "description": "An oilseed crop tolerating high temperatures."},
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "80 days", "costEstimation": "₹7,200 per acre", "description": "A summer vegetable growing well with minimal care."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dindigul",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay loam", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A high-yielding staple crop ideal for Dindigul's Kharif season."},
+          {"name": "Banana", "soilType": "Loamy", "growTime": "300 days", "costEstimation": "₹30,000 per acre", "description": "A high-profit fruit crop with consistent market demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Tomato", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹7,500 per acre", "description": "A high-demand vegetable for cooler winter months."},
+          {"name": "Carrot", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹8,500 per acre", "description": "A profitable winter vegetable yielding high returns."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A high-profit summer fruit crop with excellent returns."},
+          {"name": "Chilli", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹9,500 per acre", "description": "A profitable spice crop with stable market demand."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cuddalore",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Sugarcane", "soilType": "Clay loam", "growTime": "360 days", "costEstimation": "₹24,000 per acre", "description": "A high-profit cash crop thriving with high water availability."},
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "A profitable staple crop ideal for areas with abundant monsoon rainfall."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Black Gram", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹6,800 per acre", "description": "A legume improving soil fertility with high demand."},
+          {"name": "Sesame", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹7,500 per acre", "description": "An oilseed crop with stable market prices."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,200 per acre", "description": "A quick-growing pulse crop with high local market demand."},
+          {"name": "Cucumber", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹7,500 per acre", "description": "A fast-growing vegetable meeting demand for fresh produce."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dharmapuri",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Millet (Bajra)", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹5,200 per acre", "description": "A drought-resistant grain with high local demand."},
+          {"name": "Groundnut", "soilType": "Red sandy", "growTime": "120 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop with high market demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Turmeric", "soilType": "Loamy", "growTime": "250 days", "costEstimation": "₹20,000 per acre", "description": "A high-value spice crop yielding substantial profits."},
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop adapting well to dry winters."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A highly profitable summer fruit crop."},
+          {"name": "Chilli", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹10,000 per acre", "description": "A high-demand spice crop providing steady income."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kallakurichi",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Sugarcane", "soilType": "Clay loam", "growTime": "360 days", "costEstimation": "₹25,000 per acre", "description": "A high-yield cash crop with high profitability."},
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "A staple crop with high yield potential."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Sesame", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹7,500 per acre", "description": "An oilseed crop with stable demand."},
+          {"name": "Horse Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹5,000 per acre", "description": "A drought-tolerant pulse crop enriching soil fertility."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,500 per acre", "description": "A quick-growing pulse profitable in summer."},
+          {"name": "Cucumber", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹7,800 per acre", "description": "A high-profit summer vegetable crop."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kancheepuram",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹15,500 per acre", "description": "A water-intensive staple crop suited to Kancheepuram's monsoon."},
+          {"name": "Banana", "soilType": "Loamy", "growTime": "300 days", "costEstimation": "₹45,000 per acre", "description": "A profitable fruit crop with steady demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Brinjal (Eggplant)", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹10,000 per acre", "description": "A popular vegetable with high market demand."},
+          {"name": "Groundnut", "soilType": "Loamy", "growTime": "120 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop offering profitable yields."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A highly profitable summer fruit crop."},
+          {"name": "Bitter Gourd", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹7,000 per acre", "description": "A summer vegetable with high demand."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Krishnagiri",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Ragi (Finger Millet)", "soilType": "Red sandy loam", "growTime": "100 days", "costEstimation": "₹5,500 per acre", "description": "A nutritious grain crop, drought-resistant and suitable for moderate rainfall."},
+          {"name": "Tomato", "soilType": "Loamy", "growTime": "75 days", "costEstimation": "₹12,000 per acre", "description": "A high-profit vegetable crop with continuous market demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Carrot", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹10,500 per acre", "description": "A root vegetable with high demand in winter."},
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop with minimal water needs."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Chilli", "soilType": "Loamy", "growTime": "75 days", "costEstimation": "₹10,000 per acre", "description": "A summer crop with consistent demand and high profitability."},
+          {"name": "Okra", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹7,500 per acre", "description": "A fast-growing summer vegetable with high local demand."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ranipet",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A high-yield staple crop suitable for monsoon season."},
+          {"name": "Maize", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹10,000 per acre", "description": "A versatile cereal crop with steady demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chickpea", "soilType": "Sandy loam", "growTime": "110 days", "costEstimation": "₹7,500 per acre", "description": "A legume enhancing soil fertility with stable market prices."},
+          {"name": "Mustard", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹8,500 per acre", "description": "An oilseed crop ideal for cooler temperatures."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Bottle Gourd", "soilType": "Loamy", "growTime": "65 days", "costEstimation": "₹6,800 per acre", "description": "A summer vegetable with high demand."},
+          {"name": "Sweet Corn", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹7,500 per acre", "description": "A profitable summer crop with high market demand."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Namakkal",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Ragi (Finger Millet)", "soilType": "Red sandy loam", "growTime": "100 days", "costEstimation": "₹5,500 per acre", "description": "A highly nutritious and drought-resistant grain."},
+          {"name": "Cotton", "soilType": "Loamy", "growTime": "150 days", "costEstimation": "₹12,000 per acre", "description": "A fiber crop with high profitability."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Coriander", "soilType": "Loamy", "growTime": "60 days", "costEstimation": "₹6,500 per acre", "description": "An herb with high demand for winter season."},
+          {"name": "Sunflower", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop with good profitability."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Cucumber", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹7,800 per acre", "description": "A high-yield summer vegetable with high market demand."},
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,200 per acre", "description": "A short-duration pulse crop suitable for the Zaid season."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vellore",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹15,000 per acre", "description": "A water-intensive staple crop suited to Vellore's monsoon season."},
+          {"name": "Maize", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹10,000 per acre", "description": "A versatile and profitable cereal crop."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Groundnut", "soilType": "Sandy loam", "growTime": "120 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop ideal for dry winter conditions."},
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹9,500 per acre", "description": "A profitable oilseed crop for dry winter conditions."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A highly profitable summer fruit crop."},
+          {"name": "Bottle Gourd", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹7,000 per acre", "description": "A fast-growing vegetable with good returns."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tiruvallur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹15,500 per acre", "description": "A staple crop suited for monsoon season requiring ample water."},
+          {"name": "Maize", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹10,200 per acre", "description": "A profitable cereal crop performing well with moderate rainfall."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chickpea", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹7,500 per acre", "description": "A legume ideal for the dry Rabi season."},
+          {"name": "Mustard", "soilType": "Loamy", "growTime": "85 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop doing well in winter."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,300 per acre", "description": "A quick-growing pulse crop with high market demand."},
+          {"name": "Bitter Gourd", "soilType": "Sandy loam", "growTime": "60 days", "costEstimation": "₹7,500 per acre", "description": "A high-demand summer vegetable crop."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Thiruvarur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Paddy", "soilType": "Clay", "growTime": "120 days", "costEstimation": "₹16,000 per acre", "description": "A staple crop essential to Thiruvarur's agriculture."},
+          {"name": "Sugarcane", "soilType": "Clay loam", "growTime": "360 days", "costEstimation": "₹25,000 per acre", "description": "A high-profit crop with steady demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Black Gram", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹7,000 per acre", "description": "A legume enhancing soil fertility with profitable returns."},
+          {"name": "Sesame", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹7,500 per acre", "description": "An oilseed crop with good profitability."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A profitable summer fruit crop."},
+          {"name": "Cucumber", "soilType": "Loamy", "growTime": "60 days", "costEstimation": "₹7,500 per acre", "description": "A fast-growing vegetable for warm weather."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Nilgiri",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Tea", "soilType": "Well-drained acidic soil", "growTime": "3-5 years to mature", "costEstimation": "₹50,000 per acre (initial setup)", "description": "A high-value crop suited to Nilgiri's cool climate with consistent yields."},
+          {"name": "Potato", "soilType": "Loamy, well-drained", "growTime": "90 days", "costEstimation": "₹15,000 per acre", "description": "A root vegetable thriving in cool conditions with high profits."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Carrot", "soilType": "Loamy, rich in organic matter", "growTime": "75 days", "costEstimation": "₹12,000 per acre", "description": "A root vegetable with high demand in Nilgiri's cool climate."},
+          {"name": "Broccoli", "soilType": "Well-drained loamy", "growTime": "85 days", "costEstimation": "₹20,000 per acre", "description": "A high-value vegetable favored by cooler temperatures."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Strawberry", "soilType": "Well-drained, slightly acidic", "growTime": "75-90 days", "costEstimation": "₹35,000 per acre", "description": "A profitable fruit growing well in cool climates."},
+          {"name": "Cabbage", "soilType": "Loamy, rich in nutrients", "growTime": "90 days", "costEstimation": "₹10,000 per acre", "description": "A leafy vegetable suited for cooler temperatures."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tirupathur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Maize", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹10,000 per acre", "description": "A versatile cereal crop with high yields and moderate water needs."},
+          {"name": "Turmeric", "soilType": "Sandy loam", "growTime": "210 days", "costEstimation": "₹20,000 per acre", "description": "A high-demand spice crop with significant profitability."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Horse Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹5,500 per acre", "description": "A hardy legume enriching soil fertility."},
+          {"name": "Groundnut", "soilType": "Sandy loam", "growTime": "120 days", "costEstimation": "₹9,000 per acre", "description": "An oilseed crop with good returns and stable demand."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Bitter Gourd", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹7,200 per acre", "description": "A high-demand vegetable thriving in warm weather."},
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A popular summer fruit with high profitability."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Viluppuram",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Cotton", "soilType": "Loamy", "growTime": "180 days", "costEstimation": "₹20,000 per acre", "description": "A profitable cash crop with high demand."},
+          {"name": "Sugarcane", "soilType": "Clay loam", "growTime": "360 days", "costEstimation": "₹24,000 per acre", "description": "A high-profit crop ideal for well-watered areas."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Black Gram", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹6,800 per acre", "description": "A legume improving soil fertility with good winter yields."},
+          {"name": "Chickpea", "soilType": "Sandy loam", "growTime": "100 days", "costEstimation": "₹7,500 per acre", "description": "A pulse crop with stable market demand."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Green Gram", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹6,200 per acre", "description": "A high-demand summer pulse crop."},
+          {"name": "Pumpkin", "soilType": "Sandy loam", "growTime": "80 days", "costEstimation": "₹7,300 per acre", "description": "A profitable summer vegetable ideal for hot weather."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Chengalpattu",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Banana", "soilType": "Loamy", "growTime": "300 days", "costEstimation": "₹45,000 per acre", "description": "A profitable fruit crop with consistent market demand."},
+          {"name": "Turmeric", "soilType": "Sandy loam", "growTime": "210 days", "costEstimation": "₹20,000 per acre", "description": "A high-value spice crop with high profit potential."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chickpea", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹7,500 per acre", "description": "A pulse crop with high demand and good profitability."},
+          {"name": "Brinjal (Eggplant)", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹10,000 per acre", "description": "A vegetable with steady demand and good yields."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Cucumber", "soilType": "Loamy", "growTime": "60 days", "costEstimation": "₹7,500 per acre", "description": "A high-profit vegetable for summer."},
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A summer fruit crop with high demand."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Karur",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Sunflower", "soilType": "Loamy", "growTime": "90 days", "costEstimation": "₹9,000 per acre", "description": "A profitable oilseed crop with moderate water needs."},
+          {"name": "Cotton", "soilType": "Sandy loam", "growTime": "160 days", "costEstimation": "₹20,000 per acre", "description": "A high-value cash crop with strong market demand."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Sorghum", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹7,500 per acre", "description": "A drought-resistant cereal crop ideal for winter."},
+          {"name": "Mustard", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹8,000 per acre", "description": "An oilseed crop with high demand."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Pumpkin", "soilType": "Loamy", "growTime": "80 days", "costEstimation": "₹7,200 per acre", "description": "A profitable vegetable well-suited to warm climate."},
+          {"name": "Bitter Gourd", "soilType": "Sandy loam", "growTime": "70 days", "costEstimation": "₹7,500 per acre", "description": "A summer vegetable with steady market demand."}
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tiruvannamalai",
+    "seasons": [
+      {
+        "name": "Kharif",
+        "crops": [
+          {"name": "Pearl Millet", "soilType": "Sandy loam", "growTime": "85 days", "costEstimation": "₹5,500 per acre", "description": "A drought-tolerant cereal with high yield potential in low rainfall."},
+          {"name": "Castor", "soilType": "Loamy", "growTime": "180 days", "costEstimation": "₹12,000 per acre", "description": "An oilseed crop well-suited to semi-arid climates."}
+        ]
+      },
+      {
+        "name": "Rabi",
+        "crops": [
+          {"name": "Chickpea", "soilType": "Loamy", "growTime": "100 days", "costEstimation": "₹7,000 per acre", "description": "A profitable pulse crop growing well in winter."},
+          {"name": "Onion", "soilType": "Sandy loam", "growTime": "90 days", "costEstimation": "₹12,500 per acre", "description": "A high-value vegetable with strong market demand."}
+        ]
+      },
+      {
+        "name": "Zaid",
+        "crops": [
+          {"name": "Watermelon", "soilType": "Sandy loam", "growTime": "75 days", "costEstimation": "₹8,500 per acre", "description": "A profitable summer fruit with high demand."},
+          {"name": "Bottle Gourd", "soilType": "Loamy", "growTime": "70 days", "costEstimation": "₹7,000 per acre", "description": "A summer vegetable with high demand and minimal care needed."}
+        ]
+      }
+    ]
+  }
+]

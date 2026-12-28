@@ -1,21 +1,16 @@
-import 'package:crop_compass/Home/Splash.dart';
-
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+import 'app.dart';
 
 void main() {
-  runApp(MyApp());
-}
-
-class MyApp extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: 'Eco Crops',
-      theme: ThemeData(
-        primarySwatch: Colors.green,
-      ),
-      home: SplashScreen(), // Use Home widget as the initial screen
-    );
-  }
+  WidgetsFlutterBinding.ensureInitialized();
+  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+  SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
+    statusBarColor: Colors.transparent,
+    statusBarIconBrightness: Brightness.dark,
+    systemNavigationBarColor: Color(0xFFF2F7EF),
+    systemNavigationBarIconBrightness: Brightness.dark,
+  ));
+  runApp(const EcoCropsApp());
 }

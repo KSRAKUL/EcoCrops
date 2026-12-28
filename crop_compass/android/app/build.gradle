@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.eco_crops"
-    compileSdk = 34
+    compileSdk = 35
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -35,8 +35,4 @@ android {
 
 flutter {
     source = "../.."
-
-
-
-    // Add other necessary dependencies here
 }
